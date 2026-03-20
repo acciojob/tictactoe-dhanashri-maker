@@ -77,6 +77,7 @@ function checkWinner() {
             cells[b].style.color = "white";
             cells[c].style.color = "white";
 
+			
             return true;
         }
     }
