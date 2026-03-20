@@ -1,1 +1,38 @@
-/*  your css code here. If applicable */
+body {
+    font-family: cursive;
+    text-align: center;
+    background: #eee;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.board {
+    width: 300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e6a8b0; /* pink initially */
+    cursor: pointer;
+}
+
+.message {
+    font-size: 20px;
+    margin: 15px;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 5px;
+}
